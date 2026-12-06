@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="CLAIRE Gemini Live and ADK Multi-Agent Architecture">
+  <defs>
+    <style>
+      .bg { fill: #FAF9F6; }
+      .box { fill: #FFFFFF; stroke: #D9D5CA; stroke-width: 1.8; }
+      .box-dark { fill: #13203B; }
+      .box-green { fill: #E3EEE8; stroke: #1F8C73; stroke-width: 1.8; }
+      .box-clay { fill: #FDF4E3; stroke: #E9A23B; stroke-width: 1.8; }
+      .h { font: 700 16.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #111618; }
+      .h-w { font: 700 17.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #FFFFFF; }
+      .p { font: 500 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #4A4D55; }
+      .p-w { font: 400 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #B9D4EC; }
+      .wire { stroke: #1F8C73; stroke-width: 2.5; fill: none; stroke-dasharray: 8 6; animation: moveWire 1.8s linear infinite; }
+      .wire-b { stroke: #13203B; stroke-width: 2.2; fill: none; stroke-dasharray: 6 6; animation: moveWire 2.2s linear infinite; }
+      @keyframes moveWire { to { stroke-dashoffset: -28; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="390" rx="20" class="bg" stroke="#E5E1D6"/>
+  <text x="36" y="42" class="h">Real-Time Agentic Execution Flow (Gemini 3.8 Live + ADK ParallelAgent + Safety Guardrails)</text>
+
+  <!-- Step 1: Owner Voice -->
+  <rect x="36" y="76" width="212" height="190" rx="16" class="box"/>
+  <text x="52" y="108" class="h">Owner / Shop Floor</text>
+  <text x="52" y="134" class="p">Tamil / Hindi / Tanglish</text>
+  <text x="52" y="156" class="p">Auto-VAD &amp; Push-to-Talk</text>
+  <rect x="52" y="176" width="180" height="34" rx="8" fill="#E3EEE8"/>
+  <text x="64" y="198" class="p" style="fill:#136B58;font-weight:700">Barge-In: "No, 600"</text>
+  <text x="52" y="236" class="p">Ws: /api/voice/live</text>
+
+  <!-- Step 2: Model Armor & Gemini Live -->
+  <path class="wire" d="M 248 170 L 292 170"/>
+  <rect x="292" y="64" width="236" height="214" rx="16" class="box-dark"/>
+  <text x="310" y="96" class="h-w">Gemini 3.8 Live</text>
+  <text x="310" y="120" class="p-w">NON_BLOCKING tools</text>
+  <text x="310" y="142" class="p-w">Proactive floor alerts</text>
+  <text x="310" y="164" class="p-w">3.5 Live Translate bridge</text>
+  <rect x="310" y="186" width="200" height="34" rx="8" fill="#1F8C73"/>
+  <text x="324" y="208" class="p" style="fill:#FFFFFF;font-weight:700">Model Armor Sanitizer</text>
+  <text x="310" y="246" class="p-w">3.8 Flash TTS Read-Back</text>
+
+  <!-- Step 3: ADK ParallelAgent Fan-Out (widened to 264px cleanly) -->
+  <path class="wire-b" d="M 528 170 L 574 98"/>
+  <path class="wire-b" d="M 528 170 L 574 170"/>
+  <path class="wire-b" d="M 528 170 L 574 242"/>
+
+  <rect x="574" y="68" width="268" height="60" rx="12" class="box"/>
+  <text x="592" y="94" class="h" style="font-size:15px">TrendsAgent (4 Carbon)</text>
+  <text x="592" y="114" class="p">Search + Regression + India Map</text>
+
+  <rect x="574" y="140" width="268" height="60" rx="12" class="box-green"/>
+  <text x="592" y="166" class="h" style="font-size:15px">FlowAgent (Tested TS)</text>
+  <text x="592" y="186" class="p">BOM + Lot State + P90 Risk</text>
+
+  <rect x="574" y="212" width="268" height="60" rx="12" class="box"/>
+  <text x="592" y="238" class="h" style="font-size:15px">ConnectAgent + Memory</text>
+  <text x="592" y="258" class="p">Embedding 2 + Knowledge Graph</text>
+
+  <!-- Step 4: Critic & Human Inbox -->
+  <path class="wire" d="M 842 98 L 888 170"/>
+  <path class="wire" d="M 842 170 L 888 170"/>
+  <path class="wire" d="M 842 242 L 888 170"/>
+
+  <rect x="888" y="76" width="276" height="190" rx="16" class="box-clay"/>
+  <text x="906" y="108" class="h">Critic &amp; Confidence Gate</text>
+  <text x="906" y="134" class="p">&gt;= 75%: Read-back &amp; Post</text>
+  <text x="906" y="156" class="p">45-74%: Clarify Question</text>
+  <text x="906" y="178" class="p">Mismatch / &lt;45%: Human Inbox</text>
+  <rect x="906" y="198" width="240" height="44" rx="10" fill="#FFFFFF" stroke="#E9A23B"/>
+  <text x="918" y="217" class="p" style="font-weight:700;fill:#111618">Agent Gateway &amp; Identity</text>
+  <text x="918" y="233" class="p" style="font-size:11.5px">Blocks staff from prices &amp; BOM rates</text>
+
+  <!-- Bottom Guardrail Strip using single tspan flow to avoid any collision -->
+  <rect x="36" y="298" width="1128" height="64" rx="14" fill="#FFFFFF" stroke="#D9D5CA"/>
+  <text x="56" y="324" class="p"><tspan style="font-weight:700;fill:#111618;font-size:14px">Zero-Hallucination Contract: </tspan><tspan>Double-entry conservation (Sum = 0)  ·  300 kg yarn / 1,000 polos deterministic BOM  ·  47/47 unit tests verified</tspan></text>
+  <text x="56" y="346" class="p">Spoken corrections auto-enrich Domain Memory vocabulary in real time across WebSocket and REST endpoints</text>
+</svg>

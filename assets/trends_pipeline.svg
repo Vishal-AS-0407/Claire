@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="6-Step Trends Engine and Flow BOM Pipeline">
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; }
+      .step { fill: #F7F5F0; stroke: #D9D5CA; stroke-width: 1.6; }
+      .step-hi { fill: #E3EEE8; stroke: #1F8C73; stroke-width: 1.8; }
+      .step-bom { fill: #F7E4DB; stroke: #B9502F; stroke-width: 1.8; }
+      .t { font: 700 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #111618; }
+      .s { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #4A4D55; }
+      .n { font: 700 12px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1F8C73; }
+      .conn { stroke: #1F8C73; stroke-width: 2.2; stroke-dasharray: 6 6; fill: none; animation: flowPipe 1.6s linear infinite; }
+      @keyframes flowPipe { to { stroke-dashoffset: -24; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" class="bg" stroke="#E5E1D6"/>
+  <text x="32" y="38" class="t" style="font-size:17px">6-Step Trends Intelligence Pipeline -> Deterministic Manufacturing BOM</text>
+
+  <!-- Connectors -->
+  <path class="conn" d="M 190 120 L 214 120"/>
+  <path class="conn" d="M 374 120 L 398 120"/>
+  <path class="conn" d="M 558 120 L 582 120"/>
+  <path class="conn" d="M 742 120 L 766 120"/>
+  <path class="conn" d="M 926 120 L 950 120"/>
+
+  <!-- Step 1 -->
+  <rect x="30" y="66" width="160" height="114" rx="14" class="step"/>
+  <text x="44" y="88" class="n">STEP 01 · COLLECT</text>
+  <text x="44" y="112" class="t">Multi-Source</text>
+  <text x="44" y="132" class="s">Google Search</text>
+  <text x="44" y="149" class="s">B2B + Reddit + Trade</text>
+
+  <!-- Step 2 -->
+  <rect x="214" y="66" width="160" height="114" rx="14" class="step"/>
+  <text x="228" y="88" class="n">STEP 02 · EXPAND</text>
+  <text x="228" y="112" class="t">Query Loops</text>
+  <text x="228" y="132" class="s">Up to 3 bounded</text>
+  <text x="228" y="149" class="s">synonym expansions</text>
+
+  <!-- Step 3 -->
+  <rect x="398" y="66" width="160" height="114" rx="14" class="step-hi"/>
+  <text x="412" y="88" class="n">STEP 03 · MEASURE</text>
+  <text x="412" y="112" class="t">Linear Math</text>
+  <text x="412" y="132" class="s">y = mx + b slopes</text>
+  <text x="412" y="149" class="s">2d / 1m / 3m / 6m</text>
+
+  <!-- Step 4 -->
+  <rect x="582" y="66" width="160" height="114" rx="14" class="step"/>
+  <text x="596" y="88" class="n">STEP 04 · READ</text>
+  <text x="596" y="112" class="t">Gemini Carbon</text>
+  <text x="596" y="132" class="s">Colours, GSM, fit</text>
+  <text x="596" y="149" class="s">Maharashtra +64%</text>
+
+  <!-- Step 5 -->
+  <rect x="766" y="66" width="160" height="114" rx="14" class="step"/>
+  <text x="780" y="88" class="n">STEP 05 · CLUSTER</text>
+  <text x="780" y="112" class="t">Embedding 2</text>
+  <text x="780" y="132" class="s">Cosine grouping</text>
+  <text x="780" y="149" class="s">Cross-source score</text>
+
+  <!-- Step 6 -->
+  <rect x="950" y="66" width="220" height="114" rx="14" class="step-bom"/>
+  <text x="966" y="88" class="n" style="fill:#B9502F">STEP 06 · PLAN BOM</text>
+  <text x="966" y="112" class="t">1,000 Polos Plan</text>
+  <text x="966" y="132" class="s">300 kg 30s Yarn + trims</text>
+  <text x="966" y="149" class="s">Seeded directly to Flow</text>
+
+  <!-- Bottom summary bar -->
+  <rect x="30" y="202" width="1140" height="54" rx="12" fill="#13203B"/>
+  <text x="52" y="234" class="t" style="fill:#FFFFFF;font-size:14px">Output -> Demand Index 92 · 91% Confidence · Top Colours (Navy 45%, Black 30%) · M 34% / L 30% -> 1-Click Lot Creation</text>
+</svg>
